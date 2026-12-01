@@ -5,13 +5,13 @@
              version="3.2">
     <persistence-unit name="aulaPU" transaction-type="RESOURCE_LOCAL">
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
-        <class>es.aula.Pelicula</class>
-        <class>es.aula.Idioma</class>
+        <class>com.example.Pelicula</class>
+        <class>com.example.Idioma</class>
         <properties>
             <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver" />
             <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/sakila"/>
-            <property name="jakarta.persistence.jdbc.user" value="TU_USUARIO"/>
-            <property name="jakarta.persistence.jdbc.password" value="TU_CONTRASEÑA"/>
+            <property name="jakarta.persistence.jdbc.user" value="usuario_ficticio"/>
+            <property name="jakarta.persistence.jdbc.password" value="password_ficticia"/>
             <property name="hibernate.show_sql" value="true" />
             <property name="hibernate.format_sql" value="true" />
             <property name="hibernate.hbm2ddl.auto" value="none"/>
